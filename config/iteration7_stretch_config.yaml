@@ -1,0 +1,9 @@
+stretch_attack:
+  "0_18":
+    watermarked_dataset_path: "../../0.18_watermarked_test_dataset"
+  "0_36":
+    watermarked_dataset_path: "../../0.36_watermarked_test_dataset"
+  multipliers: [0.25, 0.5, 0.75, 1.0, 1.25, 1.5, 1.75, 2.0]
+general:
+  pca_load_dir: "../../checkpoints/PCA_20261105_1527_1337_25000.pt"
+  output_path: "../../iteration7_stretch_files"
