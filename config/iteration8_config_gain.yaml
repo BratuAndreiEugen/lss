@@ -1,0 +1,10 @@
+gain_attack:
+  "0_18":
+    watermarked_dataset_path: "../../0.18_watermarked_test_dataset"
+  "0_36":
+    watermarked_dataset_path: "../../0.36_watermarked_test_dataset"
+  gain_modifiers: [-10, -6, -3, 0, 3, 6, 10]
+  random_seed: 42
+general:
+  pca_load_dir: "../../checkpoints/PCA_20261105_1527_1337_25000.pt"
+  output_path: "../../iteration8_gain_files"
